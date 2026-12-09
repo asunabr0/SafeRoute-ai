@@ -28,3 +28,10 @@
 ![Лестница](docs/screenshots/unity_stairs.png)
 ![Аудитория](docs/screenshots/unity_classroom.png)
 ![Приложение](docs/screenshots/app_mockup.png)
+
+## Модель
+
+- `model/SafeRouteENU7.onnx` — обученный ML-агент (PPO + LSTM, Unity ML-Agents), 7 этажей ЕНУ.
+- `src/weights.js` — те же веса, перенесённые в JavaScript для режима «Нейросеть» в браузере.
+- Вход: 41 наблюдение (позиция, этаж, направление к выходу, сетка 3×3 с дымом и огнём). Выход: направление движения.
+- Проверка на 200 сценариях в Unity: 62,5% успешных эвакуаций без случайности, 70,5% со случайностью.
