@@ -24,10 +24,16 @@
 
 ## Скриншоты
 
+<p>
+<img src="docs/screenshots/app_route.png" width="200" alt="Маршрут">
+<img src="docs/screenshots/app_fire.png" width="200" alt="Огонь и дым">
+<img src="docs/screenshots/app_crowd.png" width="200" alt="Симуляция толпы">
+<img src="docs/screenshots/app_report.png" width="200" alt="Итоги эвакуации">
+</p>
+
 ![Этажи в Unity](docs/screenshots/unity_floors.png)
 ![Лестница](docs/screenshots/unity_stairs.png)
 ![Аудитория](docs/screenshots/unity_classroom.png)
-![Приложение](docs/screenshots/app_mockup.png)
 
 ## Модель
 
